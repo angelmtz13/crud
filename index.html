@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio Pro | RandomUser API</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="ph ph-address-book"></i> Gestión de Usuarios</h1>
+        <form id="form">
+            <div class="inputs-group">
+                <input type="text" id="name" placeholder="Nombre completo" required>
+                <input type="email" id="email" placeholder="Correo electrónico" required>
+            </div>
+            <button type="submit" id="submit-btn">
+                <i class="ph ph-plus-circle"></i> Guardar Usuario
+            </button>
+        </form>
+        <ul id="listaUsuarios"></ul>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
